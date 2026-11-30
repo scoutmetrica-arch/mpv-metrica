@@ -1,0 +1,803 @@
+/*/*CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0F172A;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    overflow-x: hidden;
+}
+
+
+/*CABEÇALHO*/
+
+.header {
+    width: 100%;
+    height: 100px;
+    margin: 20px 20px;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo {
+    width: 120px;
+    height: auto;
+    display: block;
+}
+
+/* MENU */
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-right: 50px;
+}
+
+/* BOTÃO LOGIN */
+
+.login {
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 9px 23px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.login:hover {
+    background: #142a5a;
+    border-color: #2563EB;
+    color: white;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-right: 50px;
+}
+
+nav a,
+#btnEsportes {
+    color: white;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Botão ESPORTES */
+#btnEsportes {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+}
+
+/* Efeito quando passa o mouse */
+nav a:hover,
+#btnEsportes:hover {
+    color: #2563EB;
+}
+
+/* Container do menu */
+.menu-esportes {
+    position: relative;
+}
+
+/* Menu flutuante */
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 38px;
+    left: -38px;
+    width: 230px;
+    padding: 22px 18px;
+    background: #142a5a;
+    border-radius: 18px;
+    z-index: 1000;
+}
+
+/* Menu aberto */
+.dropdown.ativo {
+    display: block;
+}
+
+/* Itens do menu */
+.dropdown a {
+    display: block;
+    color: white;
+    font-size: 16px;
+    font-weight: 800px;
+    padding: 7px 18px;
+    text-decoration: none;
+}
+
+.dropdown a:hover {
+    color:#aaa;
+}
+
+
+
+
+/* PÁGINA DE SUPORTE*/
+
+.pagina-suporte {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 20px 35px;
+    
+}
+
+/* CABEÇALHO*/
+.cabecalho-suporte {
+    text-align: center;
+}
+
+/* Título */
+.cabecalho-suporte h1 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+/* Subtítulo */
+.cabecalho-suporte p {
+    margin: 13px 0 10px;
+    color: #ffffff;
+    font-size: 25px;
+    font-style: italic;
+}
+
+/* Linha abaixo do subtítulo */
+.linha-titulo {
+    width: 370px;
+    height: 1px;
+    background-color: #9ca3af;
+    margin: 0 auto;
+}
+
+/*CATEGORIAS */
+.categorias-suporte {
+    margin-top: 46px;
+}
+
+/* Título categorias */
+.categorias-suporte h2 {
+    margin: 0 0 28px 3px;
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* CARDS*/
+.cards-ajuda {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+/* Card individual */
+.card-ajuda {
+    min-height: 130px;
+    width: 230px;
+    border: 2px solid #123a7c;
+    border-radius: 8px;
+    padding: 13px 10px;
+    display: flex;
+    align-items: flex-start;
+    background-color: rgba(10, 29, 65, 0.25);
+}
+
+/* ÍCONE */
+.icone-ajuda {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin-right: 16px;
+}
+
+/* CONTEÚDO*/
+.conteudo-card {
+    flex: 1;
+}
+
+/* Nome da categoria */
+.conteudo-card h3 {
+    margin: 1px 0 8px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* Lista */
+.conteudo-card ul {
+    margin: 5px;
+    padding-left: 15px;
+    color: #ffffff;
+}
+
+/* Itens */
+.conteudo-card li {
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+/* LINK ACESSAR*/
+.conteudo-card a {
+    display: block;
+    margin-top: 2px;
+    color: #00a8ff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Efeito ao passar o mouse */
+.conteudo-card a:hover {
+    color: #ffffff;
+}
+
+
+
+
+
+/* FAQ */
+
+.faq {
+    width: 100%;
+    max-width: 1000px;
+    margin: 10px 30px;
+    margin-left: 17%;
+}
+
+.faq h2 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/*CATEGORIAS */
+.faq-categorias {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.categoria-faq {
+    border: none;
+    background-color: #17264A;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.categoria-faq:hover {
+    background-color: #2563EB;
+}
+
+.categoria-faq.ativo {
+    background-color: #2563EB;
+}
+
+/* CONTEÚDO DA CATEGORIA */
+.faq-conteudo {
+    display: none;
+}
+
+.faq-conteudo.ativo {
+    display: block;
+}
+
+/*PERGUNTA */
+.pergunta {
+    border-bottom: 1px solid #263A65;
+}
+
+
+/* BOTÃO DA PERGUNTA*/
+.pergunta-botao {
+    width: 100%;
+    padding: 18px 10px;
+    border: none;
+    background: transparent;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.pergunta-botao:hover {
+    color: #2563EB;
+}
+
+.pergunta-botao span {
+    font-size: 20px;
+    color: #2563EB;
+    transition: 0.2s;
+}
+
+/* RESPOSTA */
+.resposta {
+    display: none;
+    padding: 0 10px 18px 10px;
+}
+
+.resposta p {
+    color: #D8E0F0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* RESPOSTA ABERTA */
+.pergunta.aberta .resposta {
+    display: block;
+}
+
+.pergunta.aberta .pergunta-botao span {
+    transform: rotate(45deg);
+}
+
+
+
+
+
+/* SEÇÃO DE CONTATO */
+
+.container-central {
+    width: 1000px;
+    max-width: 100%;
+    height: 400px;
+    position: relative;
+    margin: 0 auto;
+    }
+
+.contato {
+    width: 100%;
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.decoracao {
+    position: absolute;
+    left: 20px;
+    bottom: 100px; 
+    width: 270px;
+    height: 270px;
+}
+
+.decoracao img {
+    width: 350px;
+    height: 350px;
+    display: flex;
+
+}
+
+.contorno {
+    position: absolute;
+    width: 440px;
+    height: 260px;
+    top: 34px;
+    left: 35.2%;
+}
+
+.contorno svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* Textos */
+.conteudo {
+    position: absolute;
+    top: 70px;
+    left: 35.2%;
+    width: 440px;
+    text-align: center;
+}
+
+.conteudo h1 {
+    color: #F5F7FC;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.conteudo p {
+    color: #00A9F4;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+
+
+/* BOTÃO ENTRE EM CONTATO */
+.btn-contato {
+    position: absolute;
+    left: 58%;
+    bottom: 160px;
+    transform: translateX(-50%);
+    background-color: #84CC16;
+    color: white;
+    font-size: 20px;
+    padding: 9px 18px;
+    border-radius: 8px;
+    transition: 0.2s;
+    width: 200px;
+    height: 60px;
+}
+
+.btn-contato:hover {
+    background-color: #22C55E;
+    transform: translateX(-50%) translateY(-2px);
+}
+
+
+
+
+/*FUNDO ESCURO DO MODAL*/
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.55);
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* JANELA DE CONTATO*/
+
+.caixa-contato {
+    position: relative;
+    width: 700px;
+    height: 440px;
+    background-color: #10244d;
+    border-radius: 22px;
+    padding: 30px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+    animation: aparecer 0.25s ease;
+}
+
+
+/* animação */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* TÍTULO*/
+
+.caixa-contato h2 {
+    color: #cccccc;
+    font-size: 35px;
+    margin: 0 0 20px 0;
+    font-weight: bold;
+}
+
+
+/* BOTÃO FECHAR*/
+
+.fechar {
+    position: absolute;
+    right: 12px;
+    top: 8px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.fechar:hover {
+    color: #38aef0;
+}
+
+
+/* FORMULÁRIO*/
+
+#formContato {
+    border: 1px solid #38aef0;
+    border-radius: 12px;
+    padding: 20px 20px 20px 20px;
+}
+
+
+/* CAMPOS*/
+
+.campo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    height: 65px;
+}
+
+
+/* labels */
+
+.campo label {
+    width: 100px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: underline;
+    margin-right: 5px;
+}
+
+#email{
+    margin-bottom: 15px;
+}
+
+/* inputs */
+
+.campo input {
+    flex: 1;
+    height: 45px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background-color: #38aef0;
+    padding: 6px 20px;
+    color: white;
+    font-size: 20px;
+}
+
+
+/* campo texto */
+
+.campo-texto {
+    align-items: flex-start;
+}
+
+
+/* textarea */
+
+.campo textarea {
+    flex: 1;
+    height: 70px;
+    resize: none;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background-color: #38aef0;
+    margin-top: -5px;
+    padding: 6px 20px;
+    color: white;
+    font-size: 20px;
+}
+
+
+/* BOTÃO ENVIAR*/
+
+.btn-enviar {
+    display: block;
+    margin: 15px auto 0 auto;
+    width: 90px;
+    height: 40px;
+    border: none;
+    border-radius: 6px;
+    background-color: #72c900;
+    font-size: 15px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-enviar:hover {
+    background-color: #5daa00;
+}
+
+
+/*MENSAGEM DE SUCESSO*/
+
+.mensagem-sucesso {
+    position: fixed;
+    z-index: 2000;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #72c900;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    display: none;
+}
+
+/* FOOTER*/
+
+.footer {
+    width: 100%;
+    background: #001321;
+    padding: 20px 0;
+}
+
+.footer-container {
+    width: 900px;
+    max-width: 90%;
+    min-height: 125px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns:
+        1.1fr
+        1.4fr
+        1.4fr
+        2.3fr;
+}
+
+/* LOGO*/
+.footer-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 25px;
+}
+
+.footer-logo img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* COLUNAS*/
+.footer-column {
+    padding: 8px 22px;
+    border-left: 1px solid #496070;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footer-column h3 {
+    color: white;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.footer-column a {
+    color: #d6dce3;
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 1.2;
+}
+
+.footer-column a:hover {
+    color: #1599e8;
+}
+
+/*CONTATO */
+.footer-contact {
+    padding-right: 0;
+}
+
+.contact-description {
+    font-size: 10px;
+    line-height: 1.35;
+    font-style: italic;
+    color: #d0d5db;
+    max-width: 245px;
+    margin-bottom: 12px;
+}
+
+
+.contact-area {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+}
+
+/* E-MAIL + TELEFONE */
+.contact-main {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+    gap: 6px;
+}
+
+.contact-item img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.contact-item span {
+    font-size: 10px;
+    color: #cfd5db;
+    white-space: nowrap;
+}
+
+/* INSTAGRAM + LINKEDIN + FACEBOOK */
+.social-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-left: 35px;
+}
+
+.social-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30px;
+    gap: 6px;
+}
+
+.social-item img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+
+.social-item span {
+    font-size: 12px;
+    color: #cfd5db;
+    white-space: nowrap;
+    margin-left: 70px;
+}

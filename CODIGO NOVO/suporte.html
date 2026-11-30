@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Suporte | Métrica</title>
+
+    <link rel="stylesheet" href="suporte.css">
+
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    
+    <!--CABEÇALHO -->
+
+    <header class="header">
+
+        <a href="../index.html" class="logo-link">
+            <img src="./IMG/logosemescrita_claro.png" alt="Logo Métrica" class="logo">
+        </a>
+
+        <nav>
+        <a href="../index.html">INÍCIO</a>
+
+        <div class="menu-esportes">
+        <button id="btnEsportes">ESPORTES</button>
+
+        <div class="dropdown" id="dropdownEsportes">
+            <a href="../paginas/futebol.html">▸ FUTEBOL</a>
+            <a href="../paginas/basquete.html">▸ BASQUETE</a>
+            <a href="../paginas/handball.html">▸ HANDEBOL</a>
+        </div>
+        </div>
+
+        <a href="sobrenos.html">SOBRE NÓS</a>
+        <a href="suporte.html">SUPORTE</a>
+        <a href="#contato" id="linkContato">CONTATO</a>
+
+        <a class="login" href="../paginas/login.html">LOGIN</a>
+        </nav>
+
+    </header>
+
+
+     <main>
+    <section class="pagina-suporte">
+
+    <!-- TÍTULO -->
+    <div class="cabecalho-suporte">
+        <h1>Como podemos te ajudar?</h1>
+        <p>Encontre respostas para suas dúvidas</p>
+        <div class="linha-titulo"></div>
+    </div>
+
+    <!-- CATEGORIAS -->
+    <div class="categorias-suporte">
+        <h2>Categorias de ajuda</h2>
+        <div class="cards-ajuda">
+
+            <!-- JOGADOR -->
+            <div class="card-ajuda">
+                <img 
+                    src="IMG/sim1.svg"
+                    alt="Ícone jogador"
+                    class="icone-ajuda"
+                >
+                <div class="conteudo-card">
+                    <h3>JOGADOR</h3>
+                    <ul>
+                        <li>Cadastro</li>
+                        <li>Edição</li>
+                        <li>Gerenciamento</li>
+                    </ul>
+                    <a href="../paginas/jogadores.html">
+                        ACESSAR →
+                    </a>
+                </div>
+            </div>
+
+            <!-- PARTIDAS -->
+            <div class="card-ajuda">
+                <img 
+                    src="IMG/sim2.svg"
+                    alt="Ícone partidas"
+                    class="icone-ajuda"
+                >
+                <div class="conteudo-card">
+                    <h3>PARTIDAS</h3>
+                    <ul>
+                        <li>Criação</li>
+                        <li>Edição</li>
+                        <li>Gerenciamento</li>
+                    </ul>
+                    <a href="../paginas/partidas.html">
+                        ACESSAR →
+                    </a>
+                </div>
+            </div>
+
+            <!-- SCOUT -->
+            <div class="card-ajuda">
+                <img 
+                    src="IMG/sim3.svg"
+                    alt="Ícone scout"
+                    class="icone-ajuda"
+                >
+                <div class="conteudo-card">
+                    <h3>SCOUT</h3>
+                    <ul>
+                        <li>Eventos</li>
+                        <li>Dados</li>
+                        <li>Relatório</li>
+                    </ul>
+                    <a href="../paginas/scout.html">
+                        ACESSAR →
+                    </a>
+                </div>
+            </div>
+
+            <!-- CONTA -->
+            <div class="card-ajuda">
+                <img 
+                    src="IMG/sim4.svg"
+                    alt="Ícone conta"
+                    class="icone-ajuda"
+                >
+                <div class="conteudo-card">
+                    <h3>CONTA</h3>
+                    <ul>
+                        <li>Configuração</li>
+                        <li>Usuário</li>
+                        <li>Acesso</li>
+                    </ul>
+                    <a href="#contato">
+                        ACESSAR →
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+       
+
+    <!--PERGUNTAS FREQUENTES -->
+    <section class="faq">
+    <h2>Perguntas frequentes</h2>
+
+    <!-- CATEGORIAS -->
+    <div class="faq-categorias">
+        <button
+            class="categoria-faq ativo"
+            onclick="mostrarCategoria('jogador')"
+        >
+            JOGADOR
+        </button>
+        <button
+            class="categoria-faq"
+            onclick="mostrarCategoria('partidas')"
+        >
+            PARTIDAS
+        </button>
+        <button
+            class="categoria-faq"
+            onclick="mostrarCategoria('scout')"
+        >
+            SCOUT
+        </button>
+        <button
+            class="categoria-faq"
+            onclick="mostrarCategoria('conta')"
+        >
+            CONTA
+        </button>
+    </div>
+
+
+    <!--CATEGORIA JOGADOR -->
+    <div
+        class="faq-conteudo ativo"
+        id="jogador"
+    >
+
+        <div class="pergunta">
+
+            <button
+                class="pergunta-botao"
+                onclick="abrirResposta(this)"
+            >
+                Como cadastrar um jogador?
+
+                <span>+</span>
+
+            </button>
+
+            <div class="resposta">
+
+                <p>
+                    Para cadastrar um jogador, acesse a área
+                    "Jogadores" no menu principal e clique em
+                    "Adicionar jogador". Preencha as informações
+                    solicitadas e clique em salvar.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="pergunta">
+
+            <button
+                class="pergunta-botao"
+                onclick="abrirResposta(this)"
+            >
+                Como editar um jogador?
+
+                <span>+</span>
+
+            </button>
+
+            <div class="resposta">
+
+                <p>
+                    Acesse a lista de jogadores, selecione o
+                    jogador desejado e clique na opção "Editar".
+                    Após realizar as alterações, clique em salvar.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="pergunta">
+
+            <button
+                class="pergunta-botao"
+                onclick="abrirResposta(this)"
+            >
+                Como excluir um jogador?
+
+                <span>+</span>
+
+            </button>
+
+            <div class="resposta">
+
+                <p>
+                    Na lista de jogadores, selecione o jogador
+                    desejado e clique em "Excluir". Uma confirmação
+                    será solicitada antes da exclusão.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!--CATEGORIA PARTIDAS-->
+    <div
+        class="faq-conteudo"
+        id="partidas"
+    >
+
+        <div class="pergunta">
+
+            <button
+                class="pergunta-botao"
+                onclick="abrirResposta(this)"
+            >
+                Como cadastrar uma partida?
+
+                <span>+</span>
+
+            </button>
+
+            <div class="resposta">
+
+                <p>
+                    Acesse a área de partidas e selecione
+                    "Nova partida". Informe os dados da partida,
+                    como equipes, data, horário e modalidade.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="pergunta">
+
+            <button
+                class="pergunta-botao"
+                onclick="abrirResposta(this)"
+            >
+                Como visualizar uma partida?
+
+                <span>+</span>
+
+            </button>
+
+            <div class="resposta">
+
+                <p>
+                    Na área de partidas estarão disponíveis
+                    todas as partidas cadastradas pela equipe.
+                    Clique em uma delas para visualizar seus dados.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!--CATEGORIA SCOUT-->
+    <div
+        class="faq-conteudo"
+        id="scout"
+    >
+
+        <div class="pergunta">
+
+            <button
+                class="pergunta-botao"
+                onclick="abrirResposta(this)"
+            >
+                Como iniciar um scout?
+
+                <span>+</span>
+
+            </button>
+
+            <div class="resposta">
+
+                <p>
+                    Selecione uma partida cadastrada e clique
+                    em "Iniciar scout". Durante a partida,
+                    registre os eventos realizados pelos jogadores.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="pergunta">
+
+            <button
+                class="pergunta-botao"
+                onclick="abrirResposta(this)"
+            >
+                Como registrar um evento?
+
+                <span>+</span>
+
+            </button>
+
+            <div class="resposta">
+
+                <p>
+                    Durante o scout, selecione o jogador e
+                    registre o evento correspondente, como
+                    passe, finalização, gol, falta ou outro
+                    evento disponível para a modalidade.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="pergunta">
+
+            <button
+                class="pergunta-botao"
+                onclick="abrirResposta(this)"
+            >
+                Como são calculadas as estatísticas?
+
+                <span>+</span>
+
+            </button>
+
+            <div class="resposta">
+
+                <p>
+                    As estatísticas são calculadas automaticamente
+                    a partir dos eventos registrados durante o scout.
+                    Os resultados podem ser visualizados no painel
+                    de análise.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!--CATEGORIA CONTA-->
+    <div
+        class="faq-conteudo"
+        id="conta"
+    >
+
+        <div class="pergunta">
+
+            <button
+                class="pergunta-botao"
+                onclick="abrirResposta(this)"
+            >
+                Como criar uma conta?
+
+                <span>+</span>
+
+            </button>
+
+            <div class="resposta">
+
+                <p>
+                    Na página inicial, clique em "Login" e
+                    selecione a opção para criar uma nova conta.
+                    Preencha os dados solicitados e finalize o cadastro.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="pergunta">
+
+            <button
+                class="pergunta-botao"
+                onclick="abrirResposta(this)"
+            >
+                Esqueci minha senha. O que fazer?
+
+                <span>+</span>
+
+            </button>
+
+            <div class="resposta">
+
+                <p>
+                    Na tela de login, clique em "Esqueci minha senha"
+                    e siga as instruções para recuperar o acesso à conta.
+                </p>
+
+            </div>
+        </div>
+    </div>
+    </section>
+
+    
+    <section class="contato">
+        <div class="container-central">
+        <!-- Decoração da esquerda -->
+            <div class="decoracao">
+                <img src="IMG/dec3.svg" alt="">
+            </div>  
+
+        <!-- Contorno decorativo da direita -->
+        <div class="contorno">
+            <svg viewBox="0 0 440 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+                <path d="M0 145 V40 A40 40 0 0 1 40 0 H252"
+                      stroke="#007BE5" stroke-width="1"/>
+
+                <path d="M183 252 H400 A40 40 0 0 0 440 212 V108"
+                      stroke="#007BE5" stroke-width="1"/>
+
+            </svg>
+        </div>
+
+        <!-- Conteúdo textual -->
+        <div class="conteudo">
+            <h1>Não encontrou sua resposta?</h1>
+            <p>Algo está errado?</p>
+        </div>
+
+
+     <!-- BOTÃO DA PÁGINA INICIAL -->
+    <button id="abrirContato" class="btn-contato">
+        Entre em contato
+    </button>
+    </div>
+    <!-- JANELA SOBREPOSTA -->
+    <div id="modalContato" class="modal">
+
+    <div class="caixa-contato">
+
+        <!-- botão X -->
+        <button id="fecharContato" class="fechar">&times;</button>
+
+        <h2>CONTATO</h2>
+
+        <form id="formContato"
+              action="https://formspree.io/f/xbglqjon"
+              method="POST">
+
+            <div class="campo">
+                <label for="nome">NOME:</label>
+                <input type="text"
+                       id="nome"
+                       name="nome"
+                       required>
+            </div>
+
+            <div class="campo">
+                <label for="email">E-MAIL:</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       required>
+            </div>
+
+            <div class="campo campo-texto">
+                <label for="texto">TEXTO:</label>
+                <textarea id="texto"
+                          name="mensagem"
+                          required></textarea>
+            </div>
+
+            <button type="submit" class="btn-enviar">
+                ENVIAR
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+    </section>
+
+<!-- MENSAGEM DE CONFIRMAÇÃO -->
+<div id="mensagemSucesso" class="mensagem-sucesso">
+    Mensagem enviada com sucesso!
+</div>
+
+ <!--FOOTER-->
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- LOGO -->
+        <div class="footer-logo">
+            <img
+                src="./IMG/logometrica.svg"
+                alt="Métrica"
+            >
+        </div>
+
+
+        <!-- NAVEGAÇÃO -->
+        <div class="footer-column">
+            <h3>Navegação</h3>
+            <a href="../index.html">Início</a>
+            <a href="#header">Esportes</a>
+            <a href="sobrenos.html">Sobre nós</a>
+            <a href="suporte.html">Suporte</a>
+            <a href="../paginas/privacidade.html">Política de Privacidade</a>
+        </div>
+
+        <!-- RECURSOS -->
+        <div class="footer-column">
+            <h3>Recursos</h3>
+            <a href="#como-funciona">
+                Como funciona
+            </a>
+            <a href="#">
+                Planos
+            </a>
+            <a href="#">
+                Demonstração
+            </a>
+            <a href="#">
+                Blog
+            </a>
+        </div>
+
+
+        <!-- CONTATO -->
+        <div class="footer-column footer-contact" id="contato">
+            <h3>Contato</h3>
+            <p class="contact-description">
+                TEM ALGUMA DÚVIDA, SUGESTÃO OU PRECISA DE
+                AJUDA? ENVIE UMA MENSAGEM PARA NOSSA EQUIPE.
+            </p>
+
+            <div class="contact-area">
+
+        <div class="contact-main">
+
+        <div class="contact-item">
+            <img src="IMG/email.svg" alt="Email">
+            <span>metrica@gmail.com</span>
+        </div>
+
+        <div class="contact-item">
+            <img src="IMG/wpp.svg" alt="WhatsApp">
+            <span>19 971371728</span>
+        </div>
+
+    </div>
+
+
+    <div class="social-group">
+
+        <div class="social-item">
+            <img src="IMG/insta.svg" alt="Instagram">
+            <span>@metricascout</span>
+        </div>
+
+        <div class="social-item">
+            <img src="IMG/linkedin.svg" alt="LinkedIn">
+        </div>
+
+        <div class="social-item">
+            <img src="IMG/facebook.svg" alt="Facebook">
+        </div>
+
+    </div>
+
+</div>
+    </div>
+    </div>
+    </footer>
+
+
+    <script src="suporte.js"></script>
+</body>
+
+</html>
+</body>
+</html>

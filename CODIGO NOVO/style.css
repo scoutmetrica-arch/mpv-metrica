@@ -1,0 +1,830 @@
+/*CONFIGURAÇÕES GERAIS */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    background-color: #0F172A;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    overflow-x: hidden;
+}
+
+
+/*CABEÇALHO*/
+
+.header {
+    width: calc(100% - 40px);
+    height: 100px;
+    margin: 20px 20px;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+
+.logo {
+    width: 120px;
+    height: auto;
+    display: block;
+}
+
+
+/* MENU */
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-right: 50px;
+}
+
+
+/* BOTÃO LOGIN */
+
+.login {
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 9px 23px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    white-space: nowrap;
+}
+
+.login:hover {
+    background: #142a5a;
+    border-color: #2563EB;
+    color: white;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-right: 20px;
+}
+
+nav a,
+#btnEsportes {
+    color: white;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Botão ESPORTES */
+#btnEsportes {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+}
+
+/* Efeito quando passa o mouse */
+nav a:hover,
+#btnEsportes:hover {
+    color: #2563EB;
+}
+
+/* Container do menu */
+.menu-esportes {
+    position: relative;
+}
+
+/* Menu flutuante */
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 38px;
+    left: -38px;
+    width: 230px;
+    padding: 22px 18px;
+    background: #142a5a;
+    border-radius: 18px;
+    z-index: 1000;
+}
+
+/* Menu aberto */
+.dropdown.ativo {
+    display: block;
+}
+
+/* Itens do menu */
+.dropdown a {
+    display: block;
+    color: white;
+    font-size: 16px;
+    font-weight: 800px;
+    padding: 7px 18px;
+    text-decoration: none;
+}
+
+.dropdown a:hover {
+    color:#aaa;
+}
+
+
+
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0d1629;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+}
+
+
+/* HERO */
+.hero {
+    min-height: 540px;
+    padding: 35px 0 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* CONTAINER PRINCIPAL */
+.hero-container {
+    width: 950px;
+    max-width: 90%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* TEXTO*/
+.hero-text {
+    width: 360px;
+    position: relative;
+    z-index: 5;
+}
+
+/* texto azul pequeno */
+.hero-subtitle {
+    color: #1599e8;
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+
+/* TÍTULO */
+.hero-text h1 {
+    font-size: 40px;
+    line-height: 1.35;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+
+/* DESCRIÇÃO */
+.hero-description {
+    width: 270px;
+    color: #a9afbc;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+
+/* BOTÃO */
+.btn-comecar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 34px;
+    padding: 0 14px;
+    background: #2867e8;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 3px;
+    transition: 0.25s;
+}
+
+.btn-comecar:hover {
+    background: #3980ff;
+    transform: translateY(-2px);
+}
+
+
+/* ÁREA DO IPAD*/
+.hero-visual {
+    width: 470px;
+    height: 350px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* EFEITO DE PONTOS */
+.efeito-pontos {
+    position: absolute;
+    width: 600px;
+    left: -200px;
+    top: -70px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.efeito-sombra {
+    position: absolute;
+    width: 600px;
+    right: -200px;
+    top: -160px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* IPAD*/
+.ipad {
+    position: relative;
+    width: 340px;
+    height: 340px;
+    z-index: 3;
+}
+
+.ipad-demo-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.hero.hero-video .hero-visual {
+    flex: 0 1 480px;
+    width: 100%;
+    height: auto;
+    min-width: 0;
+    max-width: 480px;
+    aspect-ratio: 16 / 9;
+    transform: translateX(18px);
+}
+
+.hero.hero-video .ipad {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 16 / 9;
+}
+
+.hero.hero-video .ipad-demo-image {
+    object-fit: contain;
+    border-radius: 16px;
+    background: #0d1629;
+    box-shadow:
+        0 0 0 1px rgba(37, 99, 235, 0.3),
+        0 16px 36px rgba(0, 0, 0, 0.3),
+        0 0 22px rgba(49, 180, 244, 0.12);
+}
+
+/*COMO FUNCIONA*/
+.como-funciona {
+    padding: 20px 0 45px;
+}
+
+.funciona-container {
+    width: 950px;
+    max-width: 90%;
+    min-height: 300px;
+    margin: 0 auto;
+    padding: 25px 30px 30px;
+    border: 2px solid #075dc9;
+    border-radius: 18px;
+    background: #0d1629;
+    box-shadow:
+        0 0 10px rgba(0, 91, 200, 0.15);
+}
+
+
+/* TÍTULO */
+.funciona-container h2 {
+    font-size: 25px;
+    font-weight: 800;
+    margin-left: 10px;
+    margin-bottom: 40px;
+}
+
+
+/* CARDS*/
+.cards {
+    display: grid;
+    grid-template-columns:
+        repeat(3, 1fr);
+    gap: 44px;
+}
+
+.card {
+    min-height: 120px;
+    padding: 13px 10px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    border: 1px solid #12366b;
+
+    border-radius: 6px;
+
+    background: #0d1629;
+}
+
+
+/* ÍCONE */
+.card-icon {
+    width: 55px;
+    min-width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #31b4f4;
+}
+
+
+.card-icon img {
+    width: 170px;
+    height: 200px;
+    object-fit: contain;
+}
+
+
+/*CONTEÚDO CARD*/
+.card-content {
+    flex: 1;
+}
+
+.card-top {
+    margin-bottom: 4px;
+}
+
+.numero {
+    font-size: 20px;
+    font-weight: 800;
+    color: white;
+}
+
+.card h3 {
+    font-size: 12px;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 13px;
+    line-height: 1.35;
+    color: #d0d4dc;
+}
+
+
+
+/* ESPORTES DISPONÍVEIS*/
+.esportes {
+    padding: 35px 0 55px;
+    background: #0d1629;
+}
+
+.esportes-container {
+    width: 950px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.esportes-container h2 {
+    font-size: 25px;
+    font-weight: 800;
+    margin-left: 12px;
+    margin-bottom: 28px;
+    color: white;
+}
+
+
+/* CARDS */
+.esportes-cards {
+    display: grid;
+    grid-template-columns:
+        repeat(3, 1fr);
+    gap: 14px;
+}
+
+.esporte-card {
+    height: 138px;
+    padding: 13px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    border: 2px solid #075dc9;
+    border-radius: 15px;
+    background: #0d1c3c;
+    transition: 0.25s;
+}
+
+
+.esporte-card:hover {
+    border-color: #1599e8;
+    transform: translateY(-2px);
+}
+
+
+/* BOLA */
+.esporte-icon {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+
+/* TEXTO DO CARD */
+.esporte-info {
+    height: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.esporte-info h3 {
+    font-size: 15px;
+    font-weight: 800;
+    margin-top: 14px;
+    margin-bottom: 8px;
+    color: white;
+}
+
+.esporte-info p {
+    font-size: 13px;
+    line-height: 1.45;
+    color: #e0e4eb;
+    margin-bottom: auto;
+}
+
+.esporte-info a {
+    align-self: flex-end;
+    color: #1599e8;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-right: 50px;
+    margin-bottom: 1px;
+}
+
+.esporte-info a:hover {
+    color: #4dbdff;
+}
+
+
+
+/* DASHBOARD*/
+.dashboard {
+    padding: 25px 0 80px;
+    background: #0d1629;
+}
+
+.dashboard-container {
+    width: 970px;
+    max-width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+/* TEXTO */
+.dashboard-text {
+    padding-left: 20px;
+}
+
+.dashboard-text h2 {
+    font-size: 21px;
+    line-height: 1.4;
+    font-weight: 800;
+    margin-bottom: 18px;
+    color: white;
+}
+
+/* LISTA */
+.dashboard-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dashboard-list li {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 10px;
+    color: #e1e5eb;
+    font-size: 16px;
+}
+
+/* CHECK VERDE */
+.check {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid #72e632;
+    border-radius: 50%;
+    color: #72e632;
+    font-size: 15px;
+    line-height: 1;
+}
+
+/* IMAGEM */
+.dashboard-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dashboard-visual img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    display: block;
+}
+
+
+/* FOOTER*/
+
+.footer {
+    width: 100%;
+    background: #001321;
+    padding: 20px 0;
+}
+
+.footer-container {
+    width: 900px;
+    max-width: 90%;
+    min-height: 125px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns:
+        1.1fr
+        1.4fr
+        1.4fr
+        2.3fr;
+}
+
+/* LOGO*/
+.footer-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 25px;
+}
+
+.footer-logo img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* COLUNAS*/
+.footer-column {
+    padding: 8px 22px;
+    border-left: 1px solid #496070;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footer-column h3 {
+    color: white;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.footer-column a {
+    color: #d6dce3;
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 1.2;
+}
+
+.footer-column a:hover {
+    color: #1599e8;
+}
+
+/*CONTATO */
+.footer-contact {
+    padding-right: 0;
+}
+
+.contact-description {
+    font-size: 10px;
+    line-height: 1.35;
+    font-style: italic;
+    color: #d0d5db;
+    max-width: 245px;
+    margin-bottom: 12px;
+}
+
+
+.contact-area {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+}
+
+/* E-MAIL + TELEFONE */
+.contact-main {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+    gap: 6px;
+}
+
+.contact-item img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.contact-item span {
+    font-size: 10px;
+    color: #cfd5db;
+    white-space: nowrap;
+}
+
+/* INSTAGRAM + LINKEDIN + FACEBOOK */
+.social-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-left: 35px;
+}
+
+.social-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30px;
+    gap: 6px;
+}
+
+.social-item img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+
+.social-item span {
+    font-size: 12px;
+    color: #cfd5db;
+    white-space: nowrap;
+    margin-left: 70px;
+}
+
+@media (max-width: 760px) {
+    .header {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 18px 24px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-description {
+        width: 100%;
+        max-width: 360px;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: 470px;
+    }
+
+    .hero.hero-video .hero-visual {
+        flex: none;
+        width: 100%;
+        height: auto;
+        max-width: 480px;
+        aspect-ratio: 16 / 9;
+        margin-inline: auto;
+        align-self: center;
+        transform: none;
+    }
+
+    .cards,
+    .esportes-cards {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .dashboard-container {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .dashboard-text {
+        padding-left: 0;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .footer-logo,
+    .footer-contact {
+        grid-column: 1 / -1;
+    }
+
+    nav {
+        margin: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        gap: 10px;
+    }
+
+    .hero-text h1 {
+        font-size: 34px;
+    }
+
+    nav a,
+    #btnEsportes {
+        font-size: 13px;
+    }
+
+    .social-group {
+        margin-left: 0;
+    }
+}

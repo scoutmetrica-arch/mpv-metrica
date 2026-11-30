@@ -156,11 +156,19 @@ test('browser accounts authenticate locally and never send passwords to the API'
 
     const homepage = await fetch(origin);
     assert.equal(homepage.status, 200);
-    assert.match(await homepage.text(), /url=paginas\/esportes\.html/);
+    assert.match(await homepage.text(), /url=pagina_inicial\.html/);
+    const landingPage = await fetch(`${origin}/pagina_inicial.html`);
+    assert.equal(landingPage.status, 200);
+    const landingHtml = await landingPage.text();
+    assert.match(landingHtml, /class="login" href="paginas\/login\.html"/);
+    assert.match(landingHtml, /href="paginas\/login\.html" class="btn-comecar"/);
     for (const asset of [
         '/estilos/auth.css',
         '/scripts/local-bootstrap.js',
-        '/imagens/logo-metrica.png'
+        '/imagens/logo-metrica.png',
+        '/CODIGO%20NOVO/style.css',
+        '/CODIGO%20NOVO/script.js',
+        '/CODIGO%20NOVO/IMG/logosemescrita_claro.png'
     ]) {
         const response = await fetch(`${origin}${asset}`);
         assert.equal(response.status, 200, `${asset} should remain available`);

@@ -418,7 +418,7 @@ window.onScoutReady(() => {
         if (!config) return;
         const mainBySport = {
             basquete: ['Cesta de 2 pontos', 'Cesta de 3 pontos', 'Rebote ofensivo', 'Rebote defensivo', 'Assistência', 'Turnover'],
-            futebol: ['Drible', 'Finalização', 'Perda de bola', 'Desarme', 'Interceptação', 'Cruzamento'],
+            futebol: ['Gol', 'Drible', 'Finalização', 'Perda de bola', 'Desarme', 'Interceptação', 'Cruzamento'],
             handebol: ['Arremesso', 'Gol', 'Drible', 'Penetração', 'Desarme', 'Interceptação']
         };
         const mainActions = (mainBySport[selectedSport] || [])

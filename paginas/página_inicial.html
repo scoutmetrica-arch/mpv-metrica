@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Métrica | Scout Esportivo</title>
+
+    <link rel="stylesheet" href="../CODIGO%20NOVO/style.css">
+</head>
+
+<body>
+
+    <!--CABEÇALHO -->
+
+    <header class="header" id="header">
+
+        <a href="../pagina_inicial.html" class="logo-link">
+            <img src="../CODIGO%20NOVO/IMG/logosemescrita_claro.png" alt="Logo Métrica" class="logo">
+        </a>
+
+        <nav>
+        <a href="../pagina_inicial.html">INÍCIO</a>
+
+        <div class="menu-esportes">
+        <button id="btnEsportes">ESPORTES</button>
+
+        <div class="dropdown" id="dropdownEsportes">
+            <a href="esportes.html">▸ TODOS OS ESPORTES</a>
+            <a href="futebol.html">▸ FUTEBOL</a>
+            <a href="basquete.html">▸ BASQUETE</a>
+            <a href="handball.html">▸ HANDEBOL</a>
+        </div>
+        </div>
+
+        <a href="../CODIGO%20NOVO/sobrenos.html">SOBRE NÓS</a>
+        <a href="../CODIGO%20NOVO/suporte.html">SUPORTE</a>
+        <a href="#contato" id="linkContato">CONTATO</a>
+
+        <a class="login" href="login.html">LOGIN</a>
+        </nav>
+
+    </header>
+
+
+    <!--CONTEÚDO PRINCIPAL-->
+
+
+       <!--HERO -->
+
+    <section class="hero hero-video">
+        <div class="hero-container">
+            <!-- TEXTO -->
+            <div class="hero-text">
+                <p class="hero-subtitle">
+                    PLATAFORMA DE SCOUT ESPORTIVO
+                </p>
+                <h1>
+                    Análise esportiva<br>
+                    inteligente para<br>
+                    seu time
+                </h1>
+                <p class="hero-description">
+                    Registre eventos, acompanhe o
+                    desenvolvimento dos atletas e tome
+                    decisões com base em dados reais.
+                </p>
+                <a href="login.html" class="btn-comecar">
+                    ACESSAR FERRAMENTA
+                </a>
+            </div>
+
+            <!-- IPAD + EFEITO -->
+            <div class="hero-visual">
+                <!-- efeito de fundo -->
+                <img 
+                    src="../CODIGO%20NOVO/IMG/sombralaranja.svg"
+                    class="efeito-sombra"
+                    alt=""
+                >
+                <img 
+                    src="../CODIGO%20NOVO/IMG/bolinhaverde.svg"
+                    class="efeito-pontos"
+                    alt=""
+                >
+                <!-- iPad -->
+                <div class="ipad">
+                    <video
+                        src="../imagens/metrica_video.mp4"
+                        class="ipad-video ipad-demo-image"
+                        controls
+                        muted
+                        autoplay
+                        loop
+                        playsinline
+                        disablePictureInPicture
+                        disableRemotePlayback
+                        controlsList="nodownload noplaybackrate noremoteplayback nofullscreen"
+                        tabindex="-1"
+                        aria-label="Vídeo de demonstração do Scout Esportivo"
+                        data-hero-video
+                    ></video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!--COMO FUNCIONA-->
+
+    <section class="como-funciona" id="como-funciona">
+        <div class="funciona-container">
+            <h2>
+                Como funciona
+            </h2>
+            <div class="cards">
+                <!-- CARD 01 -->
+                <div class="card">
+                    <div class="card-icon">
+                        <img
+                            src="../CODIGO%20NOVO/IMG/simbolo1.svg"
+                            alt=""
+                        >
+                    </div>
+
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="numero">
+                                01
+                            </span>
+                        </div>
+
+                        <h3>
+                            ESCOLHA O ESPORTE
+                        </h3>
+
+                        <p>
+                            Selecione o esporte e
+                            configure sua partida ou
+                            treino
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CARD 02 -->
+                <div class="card">
+                    <div class="card-icon">
+                        <img
+                            src="../CODIGO%20NOVO/IMG/simbolo2.svg"
+                            alt=""
+                        >
+                    </div>
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="numero">
+                                02
+                            </span>
+                        </div>
+
+                        <h3>
+                            REGISTRE OS EVENTOS
+                        </h3>
+
+                        <p>
+                            Clique no campo ou quadra
+                            para registrar cada ação
+                            dos atletas
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CARD 03 -->
+                <div class="card">
+                    <div class="card-icon">
+                        <img
+                            src="../CODIGO%20NOVO/IMG/simbolo3.svg"
+                            alt=""
+                        >
+                    </div>
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="numero">
+                                03
+                            </span>
+                        </div>
+
+                        <h3>
+                            VISUALIZE ESTATÍSTICAS
+                        </h3>
+
+                        <p>
+                            Acompanhe relatórios
+                            automáticos e gráficos
+                            de desempenho
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+
+
+
+        <!--ESPORTES DISPONÍVEIS-->
+
+    <section class="esportes" id="esportes">
+
+    <div class="esportes-container">
+        <h2>Esportes disponíveis</h2>
+        <div class="esportes-cards">
+
+            <!-- FUTEBOL -->
+            <div class="esporte-card">
+                <img
+                    src="../CODIGO%20NOVO/IMG/bolafutebol.svg"
+                    class="esporte-icon"
+                    alt="Futebol"
+                >
+                <div class="esporte-info">
+                    <h3>FUTEBOL</h3>
+                    <p>
+                        Registre jogos e analise
+                        cada detalhe em campo
+                    </p>
+                    <a href="futebol.html">
+                        ACESSAR →
+                    </a>
+                </div>
+            </div>
+
+            <!-- BASQUETE -->
+            <div class="esporte-card">
+                <img
+                    src="../CODIGO%20NOVO/IMG/bolabasquete.svg"
+                    class="esporte-icon"
+                    alt="Basquete"
+                >
+                <div class="esporte-info">
+                    <h3>BASQUETE</h3>
+                    <p>
+                        Estatísticas completas
+                        para sua equipe
+                    </p>
+                    <a href="basquete.html">
+                        ACESSAR →
+                    </a>
+                </div>
+            </div>
+
+            <!-- HANDEBOL -->
+            <div class="esporte-card">
+                <img
+                src="../CODIGO%20NOVO/IMG/bolavolei.svg"
+                    class="esporte-icon"
+                alt="Bola de handebol"
+                >
+                <div class="esporte-info">
+                    <h3>HANDEBOL</h3>
+                    <p>
+                        Desempenho técnico e
+                        tático do seu time
+                    </p>
+                    <a href="handball.html">
+                        ACESSAR →
+                    </a>
+                </div>
+            </div>
+
+    </div>
+    </div>
+</section>
+
+
+
+<!-- DASHBOARD-->
+
+<section class="dashboard">
+    <div class="dashboard-container">
+
+        <!-- TEXTO -->
+        <div class="dashboard-text">
+            <h2>
+                DASHBOARD COMPLETO PARA AS<br>
+                MELHORES DECISÕES
+            </h2>
+
+            <ul class="dashboard-list">
+                <li>
+                    <span class="check">✓</span>
+                    <span>Estatísticas em tempo real</span>
+                </li>
+                <li>
+                    <span class="check">✓</span>
+                    <span>Mapas de calor e zonas</span>
+                </li>
+                <li>
+                    <span class="check">✓</span>
+                    <span>Comparação entre atletas</span>
+                </li>
+                <li>
+                    <span class="check">✓</span>
+                    <span>Relatórios personalizados</span>
+                </li>
+                </ul>
+
+        </div>
+
+        <!-- IMAGEM / VÍDEO -->
+        <div class="dashboard-visual">
+
+        </div>
+
+    </div>
+</section>
+
+
+
+<!--FOOTER-->
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- LOGO -->
+        <div class="footer-logo">
+            <img
+                src="../CODIGO%20NOVO/IMG/logometrica.svg"
+                alt="Métrica"
+            >
+        </div>
+
+
+        <!-- NAVEGAÇÃO -->
+        <div class="footer-column">
+            <h3>Navegação</h3>
+            <a href="../pagina_inicial.html">Início</a>
+            <a href="#esportes">Esportes</a>
+            <a href="../CODIGO%20NOVO/sobrenos.html">Sobre nós</a>
+            <a href="../CODIGO%20NOVO/suporte.html">Suporte</a>
+        </div>
+
+        <!-- RECURSOS -->
+        <div class="footer-column">
+            <h3>Recursos</h3>
+            <a href="#como-funciona">
+                Como funciona
+            </a>
+            <a href="guia-de-uso.html">
+                Guia de uso
+            </a>
+            <a href="privacidade.html">
+                Política de Privacidade
+            </a>
+        </div>
+
+
+        <!-- CONTATO -->
+        <div class="footer-column footer-contact" id="contato">
+            <h3>Contato</h3>
+            <p class="contact-description">
+                TEM ALGUMA DÚVIDA, SUGESTÃO OU PRECISA DE
+                AJUDA? ENVIE UMA MENSAGEM PARA NOSSA EQUIPE.
+            </p>
+
+            <div class="contact-area">
+
+        <div class="contact-main">
+
+        <div class="contact-item">
+            <img src="../CODIGO%20NOVO/IMG/email.svg" alt="Email">
+            <span>metrica@gmail.com</span>
+        </div>
+
+        <div class="contact-item">
+            <img src="../CODIGO%20NOVO/IMG/wpp.svg" alt="WhatsApp">
+            <span>19 971371728</span>
+        </div>
+
+    </div>
+
+
+    <div class="social-group">
+
+        <div class="social-item">
+            <img src="../CODIGO%20NOVO/IMG/insta.svg" alt="Instagram">
+            <span>@metricascout</span>
+        </div>
+
+        <div class="social-item">
+            <img src="../CODIGO%20NOVO/IMG/linkedin.svg" alt="LinkedIn">
+        </div>
+
+        <div class="social-item">
+            <img src="../CODIGO%20NOVO/IMG/facebook.svg" alt="Facebook">
+        </div>
+
+    </div>
+
+</div>
+    </div>
+    </div>
+    </footer>
+
+
+    <script src="../CODIGO%20NOVO/script.js"></script>
+    <script>
+        (() => {
+            const video = document.querySelector('[data-hero-video]');
+            const audioButton = document.querySelector('[data-hero-video-audio]');
+            if (!video || !audioButton) return;
+
+            const updateAudioButton = () => {
+                audioButton.textContent = video.muted ? '🔇' : '🔊';
+                audioButton.setAttribute('aria-label', video.muted ? 'Ativar áudio do vídeo' : 'Mutar áudio do vídeo');
+                audioButton.setAttribute('aria-pressed', String(!video.muted));
+            };
+
+            audioButton.addEventListener('click', () => {
+                video.muted = !video.muted;
+                updateAudioButton();
+                if (video.paused) {
+                    video.play().catch(error => console.error('Não foi possível iniciar o vídeo.', error));
+                }
+            });
+
+            video.closest('.ipad').addEventListener('contextmenu', event => event.preventDefault());
+            video.play().catch(error => console.error('Não foi possível iniciar o vídeo.', error));
+        })();
+    </script>
+</body>
+
+</html>
