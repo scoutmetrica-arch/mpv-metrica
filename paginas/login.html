@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>Entrar | Scout Esportivo</title>
+    <link rel="stylesheet" href="../estilos/auth.css">
+</head>
+<body class="auth-page" data-auth-page="login">
+    <main class="auth-layout">
+        <a class="auth-brand" href="../index.html" aria-label="Scout Esportivo, página inicial">
+            <img class="auth-brand-mark" src="../imagens/logosemescrita_claro.png" alt="">
+            <span>SCOUT <strong>ESPORTIVO</strong></span>
+        </a>
+        <section class="auth-card" aria-labelledby="auth-title">
+            <p class="auth-eyebrow">ACESSO À FERRAMENTA</p>
+            <h1 id="auth-title">Bem-vindo ao Scout Esportivo</h1>
+            <p class="auth-description">Entre com seu nome de usuário para continuar.</p>
+            <p class="auth-message" data-auth-message role="status" aria-live="polite" hidden></p>
+            <form data-login-form novalidate>
+                <label for="login-username">Nome de usuário</label>
+                <input id="login-username" name="username" type="text" autocomplete="username"
+                    minlength="3" maxlength="30" required>
+                <label for="login-password">Senha</label>
+                <div class="auth-password-field">
+                    <input id="login-password" name="password" type="password" autocomplete="current-password"
+                        maxlength="128" required>
+                    <button class="auth-password-toggle" type="button" data-password-toggle="login-password"
+                        aria-label="Mostrar senha" aria-pressed="false">Mostrar</button>
+                </div>
+                <button class="auth-submit" type="submit">Entrar</button>
+            </form>
+            <p class="auth-switch">Ainda não tem uma conta? <a href="cadastro.html">Criar conta</a></p>
+            <a class="auth-home-link" href="../index.html">Voltar para a página inicial</a>
+            <p class="auth-legal"><a href="privacidade.html">Política de Privacidade</a></p>
+        </section>
+        <p class="auth-footer">Métrica · Análise esportiva inteligente</p>
+    </main>
+    <script src="../scripts/local-bootstrap.js"></script>
+    <script src="../scripts/auth.js"></script>
+</body>
+</html>

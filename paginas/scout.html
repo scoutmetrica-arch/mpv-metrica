@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCOUT em Dados</title>
+    <link rel="stylesheet" href="../estilos/style.css">
+    <link rel="stylesheet" href="../estilos/metrica-theme.css">
+    <link rel="stylesheet" href="../estilos/tool-shell.css">
+</head>
+<body class="scout-page">
+    <div class="layout-container">
+        <header class="header tool-header">
+            <nav class="tool-navigation" aria-label="Navegação principal">
+    <a class="tool-brand" href="../index.html" aria-label="Métrica — Página inicial"><img src="../imagens/logo-metrica.png" alt="Métrica"></a>
+    <div class="tool-nav-group">
+        <a href="../index.html">Início</a>
+        <a href="esportes.html">Esportes</a>
+        <a href="times.html">Times</a>
+        <a href="jogadores.html">Jogadores</a>
+        <a data-team-route="scout" href="scout.html">Scout</a>
+        <a data-team-route="analysis" href="analise.html">Análise</a>
+        <a data-team-route="dashboard" href="time.html">Dashboard</a>
+        <a href="guia-de-uso.html">Ajuda</a>
+    </div>
+</nav>
+            <h1 class="tool-header-context">SCOUT em Dados</h1>
+        </header>
+        <div class="content-wrapper">
+            <main class="main-content">
+                <div id="scout-team-identity" class="team-identity" aria-live="polite"></div>
+                <div class="main-image-container" style="position: relative;">
+                    <img id="main-image" src="../imagens/basquete.png" alt="Visualização do Scout">
+                    <canvas id="grid-canvas" width="1696" height="960" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: auto;"></canvas>
+                </div>
+            </main>
+            <aside class="right-panel is-open" id="scout-panel" aria-hidden="false">
+                <section class="quick-scout" aria-labelledby="quick-scout-title">
+                    <div class="quick-scout-heading">
+                        <h2 id="quick-scout-title">Scout ao vivo</h2>
+                        <strong id="quick-scout-status" class="quick-scout-status" aria-live="polite">Selecione um jogador primeiro.</strong>
+                    </div>
+                    <div class="quick-clock" aria-label="Cronômetro da partida">
+                        <strong id="scout-clock-display" aria-live="off">00:00</strong>
+                        <button id="scout-clock-start" type="button">Iniciar</button>
+                        <button id="scout-clock-pause" type="button" disabled>Pausar</button>
+                        <button id="scout-clock-continue" type="button" disabled>Continuar</button>
+                        <button id="scout-clock-reset" type="button">Reiniciar</button>
+                        <details class="quick-clock-setup">
+                            <summary>Definir tempo</summary>
+                            <div>
+                                <label>Min<input id="scout-clock-minutes" type="number" min="0" max="999" value="0" aria-label="Minutos para definir o cronômetro"></label>
+                                <label>Seg<input id="scout-clock-seconds" type="number" min="0" max="59" value="0" aria-label="Segundos para definir o cronômetro"></label>
+                                <button id="scout-clock-set" type="button">Aplicar</button>
+                            </div>
+                        </details>
+                    </div>
+                    <label class="quick-period-field" for="quick-period">Período atual<select id="quick-period"></select></label>
+                    <h3 class="quick-section-title">Jogadores</h3>
+                    <div id="quick-player-buttons" class="quick-player-buttons" aria-label="Selecionar jogador"></div>
+                    <h3 class="quick-section-title">Ações principais</h3>
+                    <div id="quick-main-actions" class="quick-action-buttons" aria-label="Ações principais"></div>
+                    <details class="quick-other-actions">
+                        <summary>+ Outras ações</summary>
+                        <div id="quick-other-actions-list" class="quick-action-buttons"></div>
+                    </details>
+                    <section class="quick-history" aria-labelledby="quick-history-title">
+                        <div class="quick-history-heading">
+                            <h3 id="quick-history-title">Últimas ações</h3>
+                            <button id="quick-undo" type="button" disabled>↩ Desfazer</button>
+                        </div>
+                        <div id="quick-action-history" class="quick-action-history">
+                            <p class="empty-actions">Nenhuma ação registrada nesta partida.</p>
+                        </div>
+                    </section>
+                    <div class="quick-context">
+                        <span id="modality-label">Basquete</span>
+                        <span id="scout-match-context" class="match-context">Selecione uma partida antes de iniciar o Scout.</span>
+                        <span id="selected-position-label">Posição: não marcada</span>
+                    </div>
+                </section>
+                <details class="quick-edit-details" id="legacy-scout-editor">
+                    <summary>Editar detalhes / ação posicionada</summary>
+                    <div class="scout-panel-header"><h2>Detalhes da ação</h2><span class="scout-status" id="scout-status">Nova ação</span></div>
+                    <form id="scout-form">
+                        <label>Lado da ação<select id="action-side" name="actionSide"><option value="time">Meu time</option><option value="adversario">Adversário</option></select></label>
+                        <div class="form-grid player-row">
+                            <label id="player-field-label">Jogador<span class="player-select-field"><select id="player" name="player"><option value="">Carregando jogadores...</option></select><span id="selected-player-name" class="player-select-value" aria-hidden="true">Carregando jogadores...</span></span></label>
+                            <label id="shirt-number-field-label">Número da camiseta<input id="number" name="number" type="number" min="0" max="99" placeholder="00" readonly aria-readonly="true"></label>
+                            <label>Período<select id="period" name="period"></select></label>
+                            <label>Tempo da ação<input id="time" name="time" type="text" inputmode="numeric" placeholder="00:00"></label>
+                        </div>
+                        <label id="action-type-label">Ação<select id="action-type" name="actionType"></select></label>
+                        <div id="action-details"></div>
+                        <label>Observação<textarea id="observation" name="observation" rows="3" placeholder="Descreva a ação..."></textarea></label>
+                        <div class="scout-actions"><button type="submit" class="save-btn">Salvar ação</button><button type="button" id="cancel-edit" class="cancel-btn hidden">Cancelar edição</button></div>
+                    </form>
+                    <section class="registered-actions"><h3>Ações registradas nesta posição</h3><div id="registered-actions-list"><p class="empty-actions">Nenhuma ação registrada.</p></div></section>
+                </details>
+            </aside>
+        </div>
+        <footer class="footer"><p>Projeto Desenvolvido no Curso de Multimídia - SESI/SENAI Porto Ferreira</p></footer>
+    </div>
+    <script src="../scripts/local-bootstrap.js"></script>
+    <script src="../scripts/local-data.js"></script>
+    <script src="../scripts/session.js"></script>
+    <script src="../scripts/court-config.js"></script>
+    <script src="../scripts/team-navigation.js"></script>
+    <script src="../scripts/script.js"></script>
+    <script src="../scripts/auth.js"></script>
+</body>
+</html>

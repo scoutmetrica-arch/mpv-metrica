@@ -1,0 +1,238 @@
+.uniform-section {
+    display: grid;
+    gap: 20px;
+    margin-top: 8px;
+    border: 1px solid #264d78;
+    border-radius: 14px;
+    padding: clamp(16px, 3vw, 24px);
+    color: #eef5ff;
+    background: rgba(6, 29, 58, .72);
+}
+
+.uniform-section-heading h2 {
+    margin: 0 0 6px;
+    color: #f4f8ff;
+    font-size: 1.25rem;
+}
+
+.uniform-section-heading p {
+    margin: 0;
+    color: #9fb5d1;
+    font-size: .9rem;
+    line-height: 1.5;
+}
+
+.uniform-editor-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(190px, 250px);
+    gap: 22px;
+    align-items: start;
+}
+
+.uniform-model-picker h3,
+.uniform-color-picker h3,
+.uniform-preview-panel h3 {
+    margin: 0 0 12px;
+    color: #dceaff;
+    font-size: .95rem;
+}
+
+.uniform-model-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));
+    gap: 9px;
+}
+
+.uniform-model-option {
+    display: grid;
+    min-width: 0;
+    min-height: 120px;
+    justify-items: center;
+    align-content: center;
+    gap: 6px;
+    border: 1px solid #244b70;
+    border-radius: 10px;
+    padding: 8px 6px;
+    color: #c7d8ee;
+    background: #0b2542;
+    font: inherit;
+    font-size: .72rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+    cursor: pointer;
+}
+
+.uniform-model-option:hover {
+    border-color: #27baff;
+}
+
+.uniform-model-option.is-selected,
+.uniform-model-option[aria-pressed="true"] {
+    border-color: #a7f350;
+    color: #fff;
+    background: #123454;
+    box-shadow: 0 0 0 2px rgba(167, 243, 80, .18);
+}
+
+.team-uniform-svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.uniform-model-option .team-uniform-svg {
+    width: 62px;
+    height: 62px;
+}
+
+.uniform-editor-side {
+    display: grid;
+    gap: 20px;
+}
+
+.uniform-preview-panel {
+    display: grid;
+    justify-items: center;
+    gap: 8px;
+    border: 1px solid #244b70;
+    border-radius: 12px;
+    padding: 16px;
+    background: #081d35;
+}
+
+.uniform-preview-panel h3 {
+    justify-self: start;
+    margin-bottom: 0;
+}
+
+.uniform-live-preview {
+    width: 150px;
+    height: 150px;
+}
+
+.uniform-preview-model {
+    color: #a8bfd9;
+    font-size: .8rem;
+    text-align: center;
+}
+
+.uniform-color-controls {
+    display: grid;
+    gap: 13px;
+}
+
+.uniform-color-control {
+    display: grid;
+    gap: 7px;
+    color: #dceaff;
+    font-size: .8rem;
+    font-weight: 700;
+}
+
+.uniform-color-input-row {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.uniform-color-control input[type="color"] {
+    width: 42px;
+    height: 44px;
+    flex: 0 0 42px;
+    border: 1px solid #557294;
+    border-radius: 8px;
+    padding: 3px;
+    background: #0b2542;
+    cursor: pointer;
+}
+
+.uniform-palette {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.uniform-swatch {
+    width: 28px;
+    height: 28px;
+    border: 2px solid rgba(255, 255, 255, .35);
+    border-radius: 50%;
+    padding: 0;
+    background: var(--swatch-color);
+    cursor: pointer;
+}
+
+.uniform-swatch.is-selected,
+.uniform-swatch[aria-pressed="true"] {
+    outline: 2px solid #a7f350;
+    outline-offset: 2px;
+}
+
+.uniform-form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.uniform-form-actions button {
+    min-height: 44px;
+}
+
+.team-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    min-width: 0;
+}
+
+.team-card-top .team-identity-component {
+    flex: 1 1 auto;
+    margin: 0;
+}
+
+.team-uniform-card {
+    display: grid;
+    justify-items: center;
+    gap: 3px;
+    min-width: 58px;
+    color: #a9bfdc;
+    font-size: .62rem;
+    font-weight: 700;
+}
+
+.team-card .team-uniform-card {
+    flex: 0 0 58px;
+}
+
+.team-uniform-card .team-uniform-svg {
+    width: 46px;
+    height: 46px;
+}
+
+:where(.uniform-section button, .uniform-section input):focus-visible {
+    outline: 3px solid #b8ef5f;
+    outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+    .uniform-editor-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .uniform-editor-side {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: start;
+    }
+}
+
+@media (max-width: 480px) {
+    .uniform-editor-side {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .uniform-model-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

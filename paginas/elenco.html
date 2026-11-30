@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elenco | Métrica</title>
+    <link rel="stylesheet" href="../estilos/meus-times.css">
+    <link rel="stylesheet" href="../estilos/metrica-theme.css">
+    <link rel="stylesheet" href="../estilos/tool-shell.css">
+</head>
+<body class="formation-page">
+    <main class="formation-shell">
+        <header class="formation-header tool-header">
+            <nav class="tool-navigation" aria-label="Navegação principal">
+    <a class="tool-brand" href="../index.html" aria-label="Métrica — Página inicial"><img src="../imagens/logo-metrica.png" alt="Métrica"></a>
+    <div class="tool-nav-group">
+        <a href="../index.html">Início</a>
+        <a href="esportes.html">Esportes</a>
+        <a href="times.html">Times</a>
+        <a href="jogadores.html">Jogadores</a>
+        <a data-team-route="scout" href="scout.html">Scout</a>
+        <a data-team-route="analysis" href="analise.html">Análise</a>
+        <a data-team-route="dashboard" href="time.html">Dashboard</a>
+        <a href="guia-de-uso.html">Ajuda</a>
+    </div>
+</nav>
+            <div class="stepper tool-header-context" aria-label="Etapas">
+                <span class="done">1 Time</span><i></i><span class="current">2 Elenco</span><i></i><span>3 Partidas e Scout</span>
+            </div>
+        </header>
+        <section class="formation-title">
+            <div><span class="eyebrow">SCOUT EM DADOS</span><h1>Elenco</h1><p>Cadastre jogadores, informe seus dados e defina posições antes de registrar ações.</p></div>
+            <div id="team-context" class="context-pill"></div>
+        </section>
+        <div class="formation-layout">
+            <section class="court-card">
+                <div class="court-meta"><span id="sport-label"></span><span id="surface-label"></span></div>
+                <div class="court-stage">
+                    <img id="court-surface" alt="Piso esportivo">
+                    <img id="court-markings" alt="Marcações do campo">
+                    <div id="position-markers" class="position-markers"></div>
+                </div>
+            </section>
+            <aside id="editor-panel" class="editor-panel" aria-hidden="true">
+                <button id="close-editor" class="close-editor" type="button" aria-label="Fechar painel">×</button>
+                <span class="eyebrow">POSIÇÃO SELECIONADA</span><h2 id="editor-position">Jogador</h2>
+                <p id="editor-help">Preencha os dados para associar um jogador a esta posição.</p>
+                <form id="player-form">
+                    <label>Nome do jogador<input id="player-name" type="text" required autocomplete="off" pattern="[\p{L}\p{M}]+(?:(?:[ .’']|-)[\p{L}\p{M}]+)*" title="Use somente letras e separadores apropriados para nomes. Números não são permitidos."></label>
+                    <label>Número da camisa<input id="player-number" type="number" min="0" max="99" required></label>
+                    <label>Idade (opcional)<input id="player-age" type="number" min="1" max="120"></label>
+                    <label>Estado (opcional)<input id="player-state" maxlength="100"></label>
+                    <label>País (opcional)<input id="player-country" maxlength="100"></label>
+                    <label>Foto do jogador (opcional)<input id="player-photo" type="file" accept="image/jpeg,image/png,image/webp"></label>
+                    <img id="player-photo-preview" class="player-photo-preview" alt="Prévia da foto do jogador">
+                    <p id="player-error" class="error" role="alert"></p>
+                    <button class="primary-button" type="submit">Salvar jogador</button>
+                    <button id="remove-player" class="danger-button hidden" type="button">Remover jogador</button>
+                </form>
+            </aside>
+        </div>
+        <footer class="formation-footer">
+            <a class="outline-button" data-team-route="dashboard" href="time.html">← Voltar ao dashboard</a>
+            <button id="start-scout" class="primary-button" type="button">Ir para partidas →</button>
+        </footer>
+    </main>
+    <script src="../scripts/local-bootstrap.js"></script><script src="../scripts/local-data.js"></script><script src="../scripts/session.js"></script>
+    <script src="../scripts/court-config.js"></script><script src="../scripts/team-navigation.js"></script><script src="../scripts/jogadores.js"></script><script src="../scripts/auth.js"></script>
+</body>
+</html>

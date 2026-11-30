@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogadores | Métrica</title>
+    <link rel="stylesheet" href="../estilos/meus-times.css">
+    <link rel="stylesheet" href="../estilos/metrica-theme.css">
+    <link rel="stylesheet" href="../estilos/tool-shell.css">
+</head>
+<body>
+    <main class="app-page players-hub-page">
+        <header class="tool-header">
+            <nav class="tool-navigation" aria-label="Navegação principal">
+    <a class="tool-brand" href="../index.html" aria-label="Métrica — Página inicial"><img src="../imagens/logo-metrica.png" alt="Métrica"></a>
+    <div class="tool-nav-group">
+        <a href="../index.html">Início</a>
+        <a href="esportes.html">Esportes</a>
+        <a href="times.html">Times</a>
+        <a href="jogadores.html">Jogadores</a>
+        <a data-team-route="scout" href="scout.html">Scout</a>
+        <a data-team-route="analysis" href="analise.html">Análise</a>
+        <a data-team-route="dashboard" href="time.html">Dashboard</a>
+        <a href="guia-de-uso.html">Ajuda</a>
+    </div>
+</nav>
+            <div class="route-heading"><span class="eyebrow">SCOUT EM DADOS</span><h1>Jogadores</h1><p>Ranking e estatísticas registradas no Scout.</p></div>
+        </header>
+        <section class="player-filters panel">
+            <label>Esporte<select id="sport-filter"><option value="">Todos</option><option value="futebol">Futebol</option><option value="basquete">Basquete</option><option value="handebol">Handebol</option></select></label>
+            <label>Superfície<select id="surface-filter"><option value="">Todas</option></select></label>
+            <label>Time<select id="team-filter"><option value="">Todos os times</option></select></label>
+        </section>
+        <nav class="player-tabs" role="tablist" aria-label="Seções de jogadores">
+            <button type="button" role="tab" data-player-tab="ranking" class="is-active" aria-selected="true">Ranking</button>
+            <button type="button" role="tab" data-player-tab="profile" aria-selected="false">Perfil</button>
+            <button type="button" role="tab" data-player-tab="team" aria-selected="false">Jogadores do Time</button>
+        </nav>
+        <section id="ranking-view" class="player-view" role="tabpanel">
+            <div class="section-heading"><span class="eyebrow">DESEMPENHO</span><h2 id="ranking-title">Ranking de jogadores</h2><p>Ordenado por gols ou pontos dentro de cada esporte; empates por assistências. Apenas registros reais.</p></div>
+            <div id="ranking-list" class="player-ranking-list"></div>
+        </section>
+        <section id="profile-view" class="player-view hidden" role="tabpanel">
+            <div id="player-profile"></div>
+        </section>
+        <section id="team-players-view" class="player-view hidden" role="tabpanel">
+            <div class="section-heading"><span class="eyebrow">ELENCO</span><h2 id="team-players-title">Jogadores do Time</h2></div>
+            <div id="team-players-list" class="team-player-list"></div>
+        </section>
+        <p id="players-empty" class="empty-state hidden"></p>
+    </main>
+    <script src="../scripts/local-bootstrap.js"></script><script src="../scripts/local-data.js"></script><script src="../scripts/session.js"></script>
+    <script src="../scripts/court-config.js"></script><script src="../scripts/team-navigation.js"></script><script src="../scripts/jogadores-geral.js"></script><script src="../scripts/auth.js"></script>
+</body>
+</html>

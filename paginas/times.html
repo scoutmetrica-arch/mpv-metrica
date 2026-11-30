@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Times | Métrica</title>
+    <link rel="stylesheet" href="../estilos/meus-times.css">
+    <link rel="stylesheet" href="../estilos/team-hover.css">
+    <link rel="stylesheet" href="../estilos/metrica-theme.css">
+    <link rel="stylesheet" href="../estilos/tool-shell.css">
+    <link rel="stylesheet" href="../estilos/uniform.css">
+</head>
+<body>
+    <main class="teams-page">
+        <header class="tool-header">
+            <nav class="tool-navigation" aria-label="Navegação principal">
+    <a class="tool-brand" href="../index.html" aria-label="Métrica — Página inicial"><img src="../imagens/logo-metrica.png" alt="Métrica"></a>
+    <div class="tool-nav-group">
+        <a href="../index.html">Início</a>
+        <a href="esportes.html">Esportes</a>
+        <a href="times.html">Times</a>
+        <a href="jogadores.html">Jogadores</a>
+        <a data-team-route="scout" href="scout.html">Scout</a>
+        <a data-team-route="analysis" href="analise.html">Análise</a>
+        <a data-team-route="dashboard" href="time.html">Dashboard</a>
+        <a href="guia-de-uso.html">Ajuda</a>
+    </div>
+</nav>
+            <div>
+                <span class="eyebrow">GERENCIAMENTO</span>
+                <h1 id="teams-title">Times</h1>
+                <p id="teams-description">Selecione um time ou cadastre uma nova equipe.</p>
+            </div>
+            <div class="page-actions">
+                <a class="primary-button" id="create-team-link" href="criar-time.html">+ Criar novo time</a>
+            </div>
+        </header>
+        <section id="teams-list" class="teams-grid"></section>
+    </main>
+    <script src="../scripts/local-bootstrap.js"></script>
+    <script src="../scripts/local-data.js"></script>
+    <script src="../scripts/session.js"></script>
+    <script src="../scripts/court-config.js"></script>
+    <script src="../scripts/uniform.js"></script>
+    <script src="../scripts/team-navigation.js"></script>
+    <script src="../scripts/meus-times.js"></script>
+    <script src="../scripts/auth.js"></script>
+</body>
+</html>

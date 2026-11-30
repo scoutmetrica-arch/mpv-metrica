@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>Criar conta | Scout Esportivo</title>
+    <link rel="stylesheet" href="../estilos/auth.css">
+</head>
+<body class="auth-page" data-auth-page="register">
+    <main class="auth-layout">
+        <a class="auth-brand" href="../index.html" aria-label="Scout Esportivo, página inicial">
+            <img class="auth-brand-mark" src="../imagens/logosemescrita_claro.png" alt="">
+            <span>SCOUT <strong>ESPORTIVO</strong></span>
+        </a>
+        <section class="auth-card" aria-labelledby="auth-title">
+            <p class="auth-eyebrow">NOVA CONTA</p>
+            <h1 id="auth-title">Criar sua conta</h1>
+            <p class="auth-description">Crie um nome de usuário e uma senha para acessar a ferramenta.</p>
+            <p class="auth-message" data-auth-message role="status" aria-live="polite" hidden></p>
+            <form data-register-form novalidate>
+                <label for="register-username">Nome de usuário</label>
+                <input id="register-username" name="username" type="text" autocomplete="username"
+                    minlength="3" maxlength="30" aria-describedby="username-help" required>
+                <small class="auth-help" id="username-help">Use de 3 a 30 caracteres: letras, números, ponto, hífen ou sublinhado.</small>
+                <label for="register-password">Senha</label>
+                <div class="auth-password-field">
+                    <input id="register-password" name="password" type="password" autocomplete="new-password"
+                        minlength="8" maxlength="128" required>
+                    <button class="auth-password-toggle" type="button" data-password-toggle="register-password"
+                        aria-label="Mostrar senha" aria-pressed="false">Mostrar</button>
+                </div>
+                <label for="register-confirm-password">Confirmar senha</label>
+                <div class="auth-password-field">
+                    <input id="register-confirm-password" name="confirmPassword" type="password" autocomplete="new-password"
+                        maxlength="128" required>
+                    <button class="auth-password-toggle" type="button" data-password-toggle="register-confirm-password"
+                        aria-label="Mostrar senha" aria-pressed="false">Mostrar</button>
+                </div>
+                <button class="auth-submit" type="submit">Criar conta</button>
+            </form>
+            <p class="auth-switch">Já tem uma conta? <a href="login.html">Entrar</a></p>
+            <a class="auth-home-link" href="../index.html">Voltar para a página inicial</a>
+            <p class="auth-legal">Sua conta e seus dados ficam neste computador. Consulte a <a href="privacidade.html">Política de Privacidade</a>.</p>
+        </section>
+        <p class="auth-footer">Métrica · Análise esportiva inteligente</p>
+    </main>
+    <script src="../scripts/local-bootstrap.js"></script>
+    <script src="../scripts/auth.js"></script>
+</body>
+</html>

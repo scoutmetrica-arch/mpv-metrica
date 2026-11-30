@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de uso | Métrica</title>
+    <link rel="stylesheet" href="../estilos/meus-times.css">
+    <link rel="stylesheet" href="../estilos/metrica-theme.css">
+    <link rel="stylesheet" href="../estilos/tool-shell.css">
+</head>
+<body>
+    <main class="app-page guide-page">
+        <header class="tool-header">
+            <nav class="tool-navigation" aria-label="Navegação principal">
+                <a class="tool-brand" href="../index.html" aria-label="Métrica — Página inicial"><img src="../imagens/logo-metrica.png" alt="Métrica"></a>
+                <div class="tool-nav-group">
+                    <a href="../index.html">Início</a>
+                    <a href="esportes.html">Esportes</a>
+                    <a href="times.html">Times</a>
+                    <a href="jogadores.html">Jogadores</a>
+                    <a data-team-route="scout" href="scout.html">Scout</a>
+                    <a data-team-route="analysis" href="analise.html">Análise</a>
+                    <a data-team-route="dashboard" href="time.html">Dashboard</a>
+                    <a class="active" href="guia-de-uso.html" aria-current="page">Ajuda</a>
+                </div>
+            </nav>
+        </header>
+
+        <section class="guide-heading">
+            <span class="eyebrow">AJUDA</span>
+            <h1>Guia de uso do Métrica</h1>
+            <p>Um passo a passo para configurar uma equipe, registrar uma partida e consultar os dados do Scout.</p>
+        </section>
+
+        <section class="guide-section" aria-labelledby="guide-sports-title">
+            <h2 id="guide-sports-title">1. Escolha uma modalidade</h2>
+            <p>No menu, abra <strong>Esportes</strong> e selecione Futebol, Basquete ou Handebol. Na página da modalidade, você pode consultar as equipes ou criar uma nova.</p>
+            <div class="guide-sport-images">
+                <figure>
+                    <img src="../imagens/futebol.png" alt="Ilustração de um campo de futebol">
+                    <figcaption>Futebol</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagens/basquete.png" alt="Ilustração de uma quadra de basquete">
+                    <figcaption>Basquete</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagens/handball.png" alt="Ilustração de uma quadra de handebol">
+                    <figcaption>Handebol</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="guide-section" aria-labelledby="guide-team-title">
+            <h2 id="guide-team-title">2. Crie a equipe e cadastre os jogadores</h2>
+            <ol>
+                <li>Na modalidade escolhida, pressione <strong>Criar time</strong>.</li>
+                <li>Informe o nome, esporte e superfície. Se quiser, personalize o uniforme e salve.</li>
+                <li>Em <strong>Times</strong>, abra o elenco da equipe e cadastre cada jogador, incluindo número e posição.</li>
+            </ol>
+            <figure>
+                <img src="../imagens/Exemplo.png" alt="Exemplo da tela de configuração da equipe e posições dos jogadores">
+                <figcaption>Exemplo da configuração de jogadores e posições antes do Scout.</figcaption>
+            </figure>
+        </section>
+
+        <section class="guide-section" aria-labelledby="guide-match-title">
+            <h2 id="guide-match-title">3. Registre uma partida e faça o Scout</h2>
+            <ol>
+                <li>Abra a equipe e entre em <strong>Partidas</strong>.</li>
+                <li>Informe o adversário e a data, depois selecione <strong>Salvar partida</strong>.</li>
+                <li>Na partida criada, pressione <strong>Iniciar Scout</strong>. Se faltarem jogadores ou posições obrigatórias, complete o elenco solicitado e continue.</li>
+                <li>No Scout, selecione o jogador e a ação. Marque a posição no campo ou quadra quando necessário e salve o registro. Use <strong>Desfazer</strong> para remover a última ação se precisar corrigir um engano.</li>
+            </ol>
+        </section>
+
+        <section class="guide-section" aria-labelledby="guide-analysis-title">
+            <h2 id="guide-analysis-title">4. Consulte os resultados</h2>
+            <p>Abra <strong>Análise</strong> para consultar as ações registradas, indicadores, gráficos e mapa de posições. O <strong>Dashboard</strong> mostra o resumo da equipe, incluindo jogadores e partidas.</p>
+            <p><strong>Atenção:</strong> use o mesmo navegador e dispositivo para acessar suas informações. Elas não são sincronizadas automaticamente entre navegadores ou dispositivos.</p>
+        </section>
+
+        <section class="guide-section" aria-labelledby="guide-test-title">
+            <h2 id="guide-test-title">Roteiro de teste com outra pessoa</h2>
+            <p>Peça a alguém que ainda não conhece o sistema para realizar as tarefas abaixo sem instruções durante a navegação. Observe onde a pessoa hesita e anote suas dúvidas; use dados fictícios.</p>
+            <ol class="guide-test-list">
+                <li>Voltar à página inicial usando o menu e depois abrir a lista de esportes.</li>
+                <li>Escolher um esporte, criar um time e encontrar como cadastrar um jogador.</li>
+                <li>Criar uma partida e iniciar o Scout.</li>
+                <li>Registrar uma ação e localizar essa informação na Análise ou no Dashboard.</li>
+            </ol>
+            <p>Ao final, pergunte qual etapa foi menos clara e qual mudança tornaria o uso mais fácil. Registre o dispositivo/navegador e os pontos de dificuldade para priorizar melhorias.</p>
+        </section>
+
+        <footer class="app-footer">
+            <a href="../index.html">Página inicial</a>
+            <a href="esportes.html">Esportes</a>
+            <a href="times.html">Times</a>
+            <a href="privacidade.html">Política de Privacidade</a>
+        </footer>
+    </main>
+    <script src="../scripts/local-bootstrap.js"></script>
+    <script src="../scripts/local-data.js"></script>
+    <script src="../scripts/session.js"></script>
+    <script src="../scripts/team-navigation.js"></script>
+    <script src="../scripts/auth.js"></script>
+</body>
+</html>

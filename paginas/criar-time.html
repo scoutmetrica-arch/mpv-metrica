@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar time | Scout em Dados</title>
+    <link rel="stylesheet" href="../estilos/meus-times.css">
+    <link rel="stylesheet" href="../estilos/metrica-theme.css">
+    <link rel="stylesheet" href="../estilos/tool-shell.css">
+    <link rel="stylesheet" href="../estilos/uniform.css">
+</head>
+<body>
+    <main class="team-page">
+        <header class="tool-header">
+            <nav class="tool-navigation" aria-label="Navegação principal">
+    <a class="tool-brand" href="../index.html" aria-label="Métrica — Página inicial"><img src="../imagens/logo-metrica.png" alt="Métrica"></a>
+    <div class="tool-nav-group">
+        <a href="../index.html">Início</a>
+        <a href="esportes.html">Esportes</a>
+        <a href="times.html">Times</a>
+        <a href="jogadores.html">Jogadores</a>
+        <a data-team-route="scout" href="scout.html">Scout</a>
+        <a data-team-route="analysis" href="analise.html">Análise</a>
+        <a data-team-route="dashboard" href="time.html">Dashboard</a>
+        <a href="guia-de-uso.html">Ajuda</a>
+    </div>
+</nav>
+        </header>
+        <a href="times.html" class="back-link">← Voltar para Times</a>
+        <h1 id="page-title">Criar novo time</h1>
+        <div id="editing-team-identity" class="team-identity hidden"></div>
+        <form id="team-form" class="form-card">
+            <label>Nome do time
+                <input id="team-name" required placeholder="Ex.: Águias FC">
+            </label>
+            <label>Foto do time
+                <input id="team-photo" type="file" accept=".jpg,.jpeg,.png,.webp,image/*">
+            </label>
+            <label>Esporte
+                <select id="team-sport" required>
+                    <option value="">Selecione</option>
+                    <option value="futebol">Futebol</option>
+                    <option value="handebol">Handebol</option>
+                    <option value="basquete">Basquete</option>
+                </select>
+            </label>
+            <label>Superfície
+                <select id="team-surface" required></select>
+            </label>
+            <section class="uniform-section" id="uniform-editor" aria-labelledby="uniform-title">
+                <div class="uniform-section-heading">
+                    <h2 id="uniform-title">Uniforme do time</h2>
+                    <p>Escolha um modelo e personalize suas cores. A prévia é atualizada na hora.</p>
+                </div>
+                <div class="uniform-editor-layout">
+                    <div class="uniform-model-picker">
+                        <h3>Modelo da camiseta</h3>
+                        <div class="uniform-model-grid" data-uniform-models role="group" aria-label="Modelos de camiseta"></div>
+                    </div>
+                    <div class="uniform-editor-side">
+                        <section class="uniform-preview-panel" aria-label="Pré-visualização do uniforme">
+                            <h3>Prévia</h3>
+                            <div class="uniform-live-preview" data-uniform-preview></div>
+                            <span class="uniform-preview-model" data-uniform-model-name></span>
+                        </section>
+                        <section class="uniform-color-picker">
+                            <h3>Cores do modelo</h3>
+                            <div class="uniform-color-controls" data-uniform-colors></div>
+                        </section>
+                    </div>
+                </div>
+                <div class="uniform-form-actions">
+                    <button id="uniform-cancel" class="secondary-button" type="button">Cancelar alterações</button>
+                    <button id="uniform-reset" class="secondary-button" type="button">Restaurar modelo padrão</button>
+                </div>
+            </section>
+            <p id="team-error" class="error" role="alert"></p>
+            <button id="save-team" class="primary-button" type="submit">Criar time</button>
+        </form>
+    </main>
+    <script src="../scripts/local-bootstrap.js"></script>
+    <script src="../scripts/local-data.js"></script>
+    <script src="../scripts/session.js"></script>
+    <script src="../scripts/court-config.js"></script>
+    <script src="../scripts/uniform.js"></script>
+    <script src="../scripts/team-navigation.js"></script>
+    <script src="../scripts/criar-time.js"></script>
+    <script src="../scripts/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+.team-card,
+.team-card-hover {
+    transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+
+.team-card:hover,
+.team-card-hover:hover {
+    transform: translateY(-3px);
+    border-color: var(--brand-cyan, #27baff);
+    box-shadow: 0 12px 30px rgba(8, 123, 255, .24);
+}

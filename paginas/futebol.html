@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futebol | Métrica</title>
+    <link rel="stylesheet" href="../estilos/meus-times.css">
+    <link rel="stylesheet" href="../estilos/metrica-theme.css">
+    <link rel="stylesheet" href="../estilos/tool-shell.css">
+</head>
+<body data-sport="futebol">
+    <main class="app-page sport-page">
+        <header class="tool-header">
+            <nav class="tool-navigation" aria-label="Navegação principal">
+    <a class="tool-brand" href="../index.html" aria-label="Métrica — Página inicial"><img src="../imagens/logo-metrica.png" alt="Métrica"></a>
+    <div class="tool-nav-group">
+        <a href="../index.html">Início</a>
+        <a href="esportes.html">Esportes</a>
+        <a href="times.html">Times</a>
+        <a href="jogadores.html">Jogadores</a>
+        <a data-team-route="scout" href="scout.html">Scout</a>
+        <a data-team-route="analysis" href="analise.html">Análise</a>
+        <a data-team-route="dashboard" href="time.html">Dashboard</a>
+        <a href="guia-de-uso.html">Ajuda</a>
+    </div>
+</nav>
+        </header>
+        <section class="route-heading"><span class="eyebrow">MODALIDADE</span><h1 id="sport-heading">Futebol</h1><p id="sport-description"></p></section>
+        <section class="panel sport-surfaces"><h2>Superfícies disponíveis</h2><div id="sport-surfaces" class="surface-list"></div></section>
+        <div class="route-actions"><a id="open-teams" class="primary-button" href="times.html?esporte=futebol">Ver times de Futebol</a><a id="create-sport-team" class="secondary-button" href="criar-time.html?esporte=futebol">+ Criar time</a></div>
+    </main>
+    <script src="../scripts/local-bootstrap.js"></script><script src="../scripts/local-data.js"></script><script src="../scripts/session.js"></script>
+    <script src="../scripts/court-config.js"></script><script src="../scripts/esporte.js"></script><script src="../scripts/team-navigation.js"></script><script src="../scripts/auth.js"></script>
+</body>
+</html>

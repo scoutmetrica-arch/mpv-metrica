@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esportes | Métrica</title>
+    <link rel="stylesheet" href="../estilos/meus-times.css">
+    <link rel="stylesheet" href="../estilos/metrica-theme.css">
+    <link rel="stylesheet" href="../estilos/tool-shell.css">
+</head>
+<body>
+    <main class="app-page sports-selector-page">
+        <header class="tool-header">
+            <nav class="tool-navigation" aria-label="Navegação principal">
+    <a class="tool-brand" href="../index.html" aria-label="Métrica — Página inicial"><img src="../imagens/logo-metrica.png" alt="Métrica"></a>
+    <div class="tool-nav-group">
+        <a href="../index.html">Início</a>
+        <a href="esportes.html">Esportes</a>
+        <a href="times.html">Times</a>
+        <a href="jogadores.html">Jogadores</a>
+        <a data-team-route="scout" href="scout.html">Scout</a>
+        <a data-team-route="analysis" href="analise.html">Análise</a>
+        <a data-team-route="dashboard" href="time.html">Dashboard</a>
+        <a href="guia-de-uso.html">Ajuda</a>
+        <button class="auth-logout" type="button" data-auth-logout>Sair</button>
+    </div>
+</nav>
+        </header>
+        <section class="route-heading sports-selector-heading">
+            <span class="eyebrow">MODALIDADES</span>
+            <h1>Escolha seu esporte</h1>
+            <p>Selecione uma modalidade para organizar seu time, registrar partidas e analisar o desempenho.</p>
+        </section>
+        <section class="sports-grid">
+            <a class="sport-card" href="futebol.html">
+                <img class="sport-card-image" src="../imagens/futebol.png" alt="">
+                <span>01 · MODALIDADE</span>
+                <h2>Futebol</h2>
+                <p>Futsal, futebol de areia e de campo.</p>
+                <strong>Selecionar esporte <span aria-hidden="true">→</span></strong>
+            </a>
+            <a class="sport-card" href="basquete.html">
+                <img class="sport-card-image" src="../imagens/basquete.png" alt="">
+                <span>02 · MODALIDADE</span>
+                <h2>Basquete</h2>
+                <p>Organize equipes e acompanhe partidas.</p>
+                <strong>Selecionar esporte <span aria-hidden="true">→</span></strong>
+            </a>
+            <a class="sport-card" href="handball.html">
+                <img class="sport-card-image" src="../imagens/handball.png" alt="">
+                <span>03 · MODALIDADE</span>
+                <h2>Handebol</h2>
+                <p>Registre ações e acompanhe o desempenho do time.</p>
+                <strong>Selecionar esporte <span aria-hidden="true">→</span></strong>
+            </a>
+        </section>
+        <footer class="app-footer"><a href="../index.html">Página inicial</a><a href="times.html">Todos os times</a><a href="guia-de-uso.html">Guia de uso</a><a href="privacidade.html">Política de Privacidade</a></footer>
+    </main>
+    <script src="../scripts/local-bootstrap.js"></script>
+    <script src="../scripts/local-data.js"></script>
+    <script src="../scripts/session.js"></script>
+    <script src="../scripts/team-navigation.js"></script>
+    <script src="../scripts/auth.js"></script>
+</body>
+</html>

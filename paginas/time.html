@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard do Time | Métrica</title>
+    <link rel="stylesheet" href="../estilos/meus-times.css">
+    <link rel="stylesheet" href="../estilos/metrica-theme.css">
+    <link rel="stylesheet" href="../estilos/tool-shell.css">
+</head>
+<body>
+    <main class="team-page">
+        <header class="page-header tool-header">
+            <nav class="tool-navigation" aria-label="Navegação principal">
+    <a class="tool-brand" href="../index.html" aria-label="Métrica — Página inicial"><img src="../imagens/logo-metrica.png" alt="Métrica"></a>
+    <div class="tool-nav-group">
+        <a href="../index.html">Início</a>
+        <a href="esportes.html">Esportes</a>
+        <a href="times.html">Times</a>
+        <a href="jogadores.html">Jogadores</a>
+        <a data-team-route="scout" href="scout.html">Scout</a>
+        <a data-team-route="analysis" href="analise.html">Análise</a>
+        <a data-team-route="dashboard" href="time.html">Dashboard</a>
+        <a href="guia-de-uso.html">Ajuda</a>
+    </div>
+</nav>
+        </header>
+        <a href="times.html" class="back-link">← Voltar para Times</a>
+        <div id="team-dashboard-content">
+            <h1 id="page-title">Dashboard do Time</h1>
+            <div id="team-identity" class="team-identity"></div>
+            <section id="team-dashboard" class="team-dashboard" aria-label="Resumo do time">
+                <div class="dashboard-stats">
+                    <article class="dashboard-stat"><strong id="dashboard-sport">—</strong><span>Esporte</span></article>
+                    <article class="dashboard-stat"><strong id="dashboard-player-count">0</strong><span>Jogadores no elenco</span></article>
+                    <article class="dashboard-stat"><strong id="dashboard-match-count">0</strong><span>Partidas</span></article>
+                </div>
+                <div class="dashboard-shortcuts">
+                    <a class="dashboard-shortcut" data-team-route="roster" href="elenco.html"><strong>Elenco</strong><span>Gerencie jogadores, informações e posições na quadra/campo.</span><b>Gerenciar elenco →</b></a>
+                    <a class="dashboard-shortcut" data-team-route="matches" href="partidas.html"><strong>Partidas</strong><span>Consulte os placares registrados e inicie o Scout.</span><b>Ver partidas →</b></a>
+                    <a class="dashboard-shortcut" data-team-route="scout" href="scout.html"><strong>Scout</strong><span>Registre ações da equipe ou do adversário.</span><b>Abrir Scout →</b></a>
+                    <a class="dashboard-shortcut" data-team-route="analysis" data-analysis-scope="team" href="analise.html"><strong>Análise</strong><span>Consulte os registros associados a este time.</span><b>Abrir análise →</b></a>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="../scripts/local-bootstrap.js"></script><script src="../scripts/local-data.js"></script><script src="../scripts/session.js"></script>
+    <script src="../scripts/court-config.js"></script><script src="../scripts/team-navigation.js"></script><script src="../scripts/time.js"></script><script src="../scripts/auth.js"></script>
+</body>
+</html>
